@@ -1,0 +1,5 @@
+tarjet/
+nbproject/private/
+*.class
+*.exe
+jre/
